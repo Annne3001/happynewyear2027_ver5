@@ -1,0 +1,1164 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đón Tết Đinh Mùi 2027 - Sum Vầy & Kỷ Niệm</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font chữ ngày Tết hỗ trợ đầy đủ dấu tiếng Việt -->
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500;600;700;800;900&family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        tet: ['"Be Vietnam Pro"', 'sans-serif'],
+                        springScript: ['"Dancing Script"', 'cursive'],
+                        tetSerif: ['"Playfair Display"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* === BIẾN MÀU ĐỘNG CHO BỘ CHỌN PHONG MÀU === */
+        :root {
+            --bg-base: #fdf7eb;
+            --bg-grad: radial-gradient(circle at 50% 15%, rgba(250, 224, 173, 0.72) 0%, rgba(247, 234, 206, 0.92) 62%, rgba(253, 248, 238, 1) 100%),
+                       radial-gradient(circle at 12% 85%, rgba(234, 179, 56, 0.22) 0%, transparent 45%),
+                       radial-gradient(circle at 88% 15%, rgba(214, 148, 82, 0.22) 0%, transparent 45%);
+            --text-main: #4d280c;
+            --text-heading: #542708;
+            --text-muted: #7d4314;
+            --text-script: #944d14;
+            --accent-primary: #a85a19;
+            --accent-secondary: #82410d;
+            --accent-gold: #b87a09;
+            --card-bg: rgba(255, 252, 245, 0.9);
+            --card-border: rgba(196, 136, 72, 0.36);
+            --card-shadow: 0 12px 32px rgba(120, 66, 18, 0.11), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+            --banner-bg: linear-gradient(180deg, rgba(255, 253, 248, 0.95) 0%, rgba(247, 231, 200, 0.95) 100%);
+            --banner-border: #cfa069;
+            --banner-shadow: 0 2px 0 rgba(255, 250, 235, 0.95);
+            --title-grad: linear-gradient(135deg, #5c2d0c 0%, #a85a19 55%, #b87a09 100%);
+            --lixi-bg: linear-gradient(165deg, #fffdf7 0%, #faebd2 100%);
+            --lixi-border: rgba(184, 107, 40, 0.42);
+            --lixi-dash: rgba(184, 107, 40, 0.38);
+            --overlay-bg: rgba(253, 246, 232, 0.95);
+            --subbox-bg: #fcf3e1;
+            --btn-soft-bg: #faebd2;
+            --btn-soft-hover: #f2dbb3;
+            --btn-primary-text: #ffffff;
+            --modal-bg: #fffdf7;
+            --backdrop-dim: rgba(56, 27, 7, 0.55);
+            --scrollbar-track: #fdf6e8;
+            --scrollbar-thumb: linear-gradient(180deg, #d6964d, #9c5216);
+        }
+
+        /* 1. Kem Bơ & Nâu Caramel Ấm Áp */
+        body[data-theme="caramel"] {
+            --bg-base: #fdf7eb;
+            --bg-grad: radial-gradient(circle at 50% 15%, rgba(250, 224, 173, 0.72) 0%, rgba(247, 234, 206, 0.92) 62%, rgba(253, 248, 238, 1) 100%),
+                       radial-gradient(circle at 12% 85%, rgba(234, 179, 56, 0.22) 0%, transparent 45%),
+                       radial-gradient(circle at 88% 15%, rgba(214, 148, 82, 0.22) 0%, transparent 45%);
+            --text-main: #4d280c;
+            --text-heading: #542708;
+            --text-muted: #7d4314;
+            --text-script: #944d14;
+            --accent-primary: #a85a19;
+            --accent-secondary: #82410d;
+            --accent-gold: #b87a09;
+            --card-bg: rgba(255, 252, 245, 0.9);
+            --card-border: rgba(196, 136, 72, 0.36);
+            --card-shadow: 0 12px 32px rgba(120, 66, 18, 0.11), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+            --banner-bg: linear-gradient(180deg, rgba(255, 253, 248, 0.95) 0%, rgba(247, 231, 200, 0.95) 100%);
+            --banner-border: #cfa069;
+            --banner-shadow: 0 2px 0 rgba(255, 250, 235, 0.95);
+            --title-grad: linear-gradient(135deg, #5c2d0c 0%, #a85a19 55%, #b87a09 100%);
+            --lixi-bg: linear-gradient(165deg, #fffdf7 0%, #faebd2 100%);
+            --lixi-border: rgba(184, 107, 40, 0.42);
+            --lixi-dash: rgba(184, 107, 40, 0.38);
+            --overlay-bg: rgba(253, 246, 232, 0.95);
+            --subbox-bg: #fcf3e1;
+            --btn-soft-bg: #faebd2;
+            --btn-soft-hover: #f2dbb3;
+            --btn-primary-text: #ffffff;
+            --modal-bg: #fffdf7;
+            --backdrop-dim: rgba(56, 27, 7, 0.55);
+            --scrollbar-track: #fdf6e8;
+            --scrollbar-thumb: linear-gradient(180deg, #d6964d, #9c5216);
+        }
+
+        /* 2. Hồng Pastel Sáng Dịu Dàng */
+        body[data-theme="pastel-pink"] {
+            --bg-base: #fff4f8;
+            --bg-grad: radial-gradient(circle at 50% 15%, rgba(255, 204, 222, 0.72) 0%, rgba(255, 236, 243, 0.92) 62%, rgba(255, 246, 249, 1) 100%),
+                       radial-gradient(circle at 12% 85%, rgba(255, 224, 158, 0.28) 0%, transparent 45%),
+                       radial-gradient(circle at 88% 15%, rgba(249, 184, 208, 0.34) 0%, transparent 45%);
+            --text-main: #4d1024;
+            --text-heading: #6b1432;
+            --text-muted: #7d2442;
+            --text-script: #9e224c;
+            --accent-primary: #c43766;
+            --accent-secondary: #9e224c;
+            --accent-gold: #c48108;
+            --card-bg: rgba(255, 252, 253, 0.88);
+            --card-border: rgba(219, 112, 147, 0.36);
+            --card-shadow: 0 12px 32px rgba(148, 43, 79, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+            --banner-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 230, 239, 0.96) 100%);
+            --banner-border: #f0a8c2;
+            --banner-shadow: 0 2px 0 rgba(255, 255, 255, 0.9);
+            --title-grad: linear-gradient(135deg, #8f1d44 0%, #c93b6b 55%, #b87708 100%);
+            --lixi-bg: linear-gradient(165deg, #fff9fb 0%, #ffe6ef 100%);
+            --lixi-border: rgba(199, 70, 112, 0.42);
+            --lixi-dash: rgba(199, 70, 112, 0.32);
+            --overlay-bg: rgba(255, 242, 247, 0.95);
+            --subbox-bg: #fff0f5;
+            --btn-soft-bg: #ffe6ef;
+            --btn-soft-hover: #ffd4e4;
+            --btn-primary-text: #ffffff;
+            --modal-bg: #fff7fa;
+            --backdrop-dim: rgba(61, 10, 28, 0.55);
+            --scrollbar-track: #fff2f6;
+            --scrollbar-thumb: linear-gradient(180deg, #e57a9d, #b8325d);
+        }
+
+        /* 3. San Hô Đào & Vàng Nhạt */
+        body[data-theme="peach-coral"] {
+            --bg-base: #fff6f0;
+            --bg-grad: radial-gradient(circle at 50% 15%, rgba(255, 194, 163, 0.68) 0%, rgba(255, 236, 222, 0.92) 62%, rgba(255, 248, 242, 1) 100%),
+                       radial-gradient(circle at 12% 85%, rgba(255, 230, 153, 0.42) 0%, transparent 45%),
+                       radial-gradient(circle at 88% 15%, rgba(255, 168, 138, 0.34) 0%, transparent 45%);
+            --text-main: #5c1e10;
+            --text-heading: #78220e;
+            --text-muted: #8c341b;
+            --text-script: #b53b1b;
+            --accent-primary: #d9532f;
+            --accent-secondary: #b53b1b;
+            --accent-gold: #c98408;
+            --card-bg: rgba(255, 252, 249, 0.88);
+            --card-border: rgba(235, 134, 99, 0.36);
+            --card-shadow: 0 12px 32px rgba(179, 75, 42, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.92);
+            --banner-bg: linear-gradient(180deg, rgba(255, 253, 247, 0.96) 0%, rgba(255, 232, 214, 0.96) 100%);
+            --banner-border: #f2a685;
+            --banner-shadow: 0 2px 0 rgba(255, 248, 224, 0.95);
+            --title-grad: linear-gradient(135deg, #9e2a12 0%, #d9532f 55%, #b87909 100%);
+            --lixi-bg: linear-gradient(165deg, #fffaf5 0%, #ffe8d6 100%);
+            --lixi-border: rgba(217, 99, 62, 0.42);
+            --lixi-dash: rgba(212, 148, 21, 0.42);
+            --overlay-bg: rgba(255, 245, 238, 0.95);
+            --subbox-bg: #fff3ea;
+            --btn-soft-bg: #ffe8d6;
+            --btn-soft-hover: #ffd6b8;
+            --btn-primary-text: #ffffff;
+            --modal-bg: #fffaf5;
+            --backdrop-dim: rgba(71, 23, 12, 0.55);
+            --scrollbar-track: #fff4ec;
+            --scrollbar-thumb: linear-gradient(180deg, #ff9e7d, #d9532f);
+        }
+
+        /* 4. Đen Than Sang Trọng & Vàng Kim */
+        body[data-theme="obsidian-gold"] {
+            --bg-base: #121110;
+            --bg-grad: radial-gradient(circle at 50% 15%, rgba(212, 168, 67, 0.2) 0%, rgba(26, 23, 20, 0.96) 65%, rgba(14, 13, 12, 1) 100%),
+                       radial-gradient(circle at 15% 85%, rgba(249, 220, 132, 0.1) 0%, transparent 45%),
+                       radial-gradient(circle at 85% 15%, rgba(226, 169, 59, 0.12) 0%, transparent 45%);
+            --text-main: #f5f0e6;
+            --text-heading: #fff4d2;
+            --text-muted: #e6c77a;
+            --text-script: #f9dc84;
+            --accent-primary: #eab338;
+            --accent-secondary: #d49415;
+            --accent-gold: #f9dc84;
+            --card-bg: linear-gradient(145deg, rgba(42, 38, 34, 0.85) 0%, rgba(22, 20, 18, 0.94) 100%);
+            --card-border: rgba(234, 179, 56, 0.35);
+            --card-shadow: 0 12px 36px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 244, 210, 0.14);
+            --banner-bg: linear-gradient(180deg, rgba(46, 41, 35, 0.95) 0%, rgba(20, 18, 16, 0.98) 100%);
+            --banner-border: rgba(234, 179, 56, 0.45);
+            --banner-shadow: 0 3px 0 #3b2b08, 0 10px 24px rgba(0, 0, 0, 0.85);
+            --title-grad: linear-gradient(135deg, #FFFDF5 0%, #F9DC84 48%, #D49415 100%);
+            --lixi-bg: linear-gradient(165deg, rgba(54, 47, 38, 0.92) 0%, rgba(25, 22, 19, 0.96) 100%);
+            --lixi-border: rgba(234, 179, 56, 0.45);
+            --lixi-dash: rgba(249, 220, 132, 0.32);
+            --overlay-bg: rgba(18, 17, 16, 0.94);
+            --subbox-bg: rgba(34, 30, 26, 0.85);
+            --btn-soft-bg: rgba(234, 179, 56, 0.16);
+            --btn-soft-hover: rgba(234, 179, 56, 0.28);
+            --btn-primary-text: #1c1607;
+            --modal-bg: #1e1b18;
+            --backdrop-dim: rgba(0, 0, 0, 0.82);
+            --scrollbar-track: #121110;
+            --scrollbar-thumb: linear-gradient(180deg, #f9dc84, #b87a09);
+        }
+
+        /* 5. Xanh Đêm & Bạc/Vàng */
+        body[data-theme="midnight-silver-gold"] {
+            --bg-base: #040814;
+            --bg-grad: radial-gradient(circle at 50% 18%, rgba(29, 66, 138, 0.42) 0%, rgba(8, 17, 38, 0.95) 68%, rgba(3, 6, 15, 1) 100%),
+                       radial-gradient(circle at 12% 85%, rgba(247, 213, 96, 0.10) 0%, transparent 42%),
+                       radial-gradient(circle at 88% 15%, rgba(220, 231, 247, 0.11) 0%, transparent 42%);
+            --text-main: #f8fafc;
+            --text-heading: #ffe875;
+            --text-muted: #dce7f7;
+            --text-script: #f7d560;
+            --accent-primary: #f7d560;
+            --accent-secondary: #d99b16;
+            --accent-gold: #f7d560;
+            --card-bg: linear-gradient(145deg, rgba(16, 33, 71, 0.78) 0%, rgba(7, 14, 32, 0.88) 100%);
+            --card-border: rgba(220, 231, 247, 0.28);
+            --card-shadow: 0 12px 36px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.18), inset 0 0 20px rgba(247, 213, 96, 0.04);
+            --banner-bg: linear-gradient(180deg, rgba(11, 27, 58, 0.92) 0%, rgba(5, 11, 26, 0.96) 100%);
+            --banner-border: rgba(247, 213, 96, 0.35);
+            --banner-shadow: 0 2px 0 #0b1c3d, 0 4px 0 #050d1f, 0 10px 22px rgba(0, 0, 0, 0.92);
+            --title-grad: linear-gradient(135deg, #FFFFFF 0%, #E6EEF8 36%, #F7D560 72%, #D99B16 100%);
+            --lixi-bg: linear-gradient(165deg, rgba(20, 42, 89, 0.9) 0%, rgba(8, 16, 36, 0.96) 100%);
+            --lixi-border: rgba(247, 213, 96, 0.45);
+            --lixi-dash: rgba(220, 231, 247, 0.24);
+            --overlay-bg: rgba(4, 9, 23, 0.92);
+            --subbox-bg: rgba(7, 17, 38, 0.8);
+            --btn-soft-bg: rgba(220, 231, 247, 0.15);
+            --btn-soft-hover: rgba(220, 231, 247, 0.25);
+            --btn-primary-text: #091326;
+            --modal-bg: #07132b;
+            --backdrop-dim: rgba(0, 0, 0, 0.8);
+            --scrollbar-track: #040814;
+            --scrollbar-thumb: linear-gradient(180deg, #eef4fc, #f7d560);
+        }
+
+        /* 6. Đỏ Truyền Thống & Vàng Kim */
+        body[data-theme="crimson-gold"] {
+            --bg-base: #1a0304;
+            --bg-grad: radial-gradient(circle at 50% 15%, rgba(168, 14, 24, 0.45) 0%, rgba(45, 5, 8, 0.94) 65%, rgba(20, 2, 3, 1) 100%),
+                       radial-gradient(circle at 15% 85%, rgba(245, 196, 66, 0.14) 0%, transparent 45%),
+                       radial-gradient(circle at 85% 15%, rgba(226, 169, 59, 0.14) 0%, transparent 45%);
+            --text-main: #fff5e4;
+            --text-heading: #ffe885;
+            --text-muted: #f7d08a;
+            --text-script: #f9dc84;
+            --accent-primary: #e63946;
+            --accent-secondary: #b91c1c;
+            --accent-gold: #f5c442;
+            --card-bg: linear-gradient(145deg, rgba(84, 10, 16, 0.82) 0%, rgba(36, 4, 7, 0.92) 100%);
+            --card-border: rgba(245, 196, 66, 0.36);
+            --card-shadow: 0 12px 36px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 232, 133, 0.18);
+            --banner-bg: linear-gradient(180deg, rgba(112, 12, 20, 0.95) 0%, rgba(42, 4, 7, 0.98) 100%);
+            --banner-border: rgba(245, 196, 66, 0.48);
+            --banner-shadow: 0 2px 0 #5e070e, 0 4px 0 #330307, 0 10px 22px rgba(0, 0, 0, 0.88);
+            --title-grad: linear-gradient(135deg, #FFFDF5 0%, #F9DC84 46%, #E2A93B 100%);
+            --lixi-bg: linear-gradient(165deg, rgba(135, 16, 26, 0.92) 0%, rgba(56, 5, 10, 0.97) 100%);
+            --lixi-border: rgba(245, 196, 66, 0.48);
+            --lixi-dash: rgba(249, 220, 132, 0.34);
+            --overlay-bg: rgba(24, 3, 5, 0.94);
+            --subbox-bg: rgba(54, 6, 10, 0.85);
+            --btn-soft-bg: rgba(245, 196, 66, 0.16);
+            --btn-soft-hover: rgba(245, 196, 66, 0.28);
+            --btn-primary-text: #fff9ec;
+            --modal-bg: #290407;
+            --backdrop-dim: rgba(0, 0, 0, 0.82);
+            --scrollbar-track: #1a0304;
+            --scrollbar-thumb: linear-gradient(180deg, #f9dc84, #c92a2a);
+        }
+
+        body {
+            background-color: var(--bg-base);
+            background-image:
+                var(--bg-grad),
+                url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23c48112' fill-opacity='0.045' fill-rule='evenodd'%3E%3Cpath d='M0 0h40v40H0V0zm40 40h40v40H40V40zm0-40h20v20H40V0zm10 10h20v20H50V10zM0 40h20v20H0V40zm10 10h20v20H10V50z'/%3E%3Ccircle cx='40' cy='40' r='6' stroke='%23c48112' stroke-width='1.5' stroke-opacity='0.06' fill='none'/%3E%3C/g%3E%3C/svg%3E");
+            background-attachment: fixed;
+            color: var(--text-main);
+            overflow-x: hidden;
+            font-family: 'Be Vietnam Pro', sans-serif;
+            transition: background-color 0.35s ease, color 0.35s ease;
+        }
+
+        .tet-watermark {
+            position: fixed;
+            pointer-events: none;
+            z-index: 1;
+            color: var(--accent-primary);
+            opacity: 0.065;
+            user-select: none;
+            transition: all 0.5s ease;
+        }
+
+        .glass-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1.5px solid var(--card-border);
+            box-shadow: var(--card-shadow);
+            transition: background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .gold-gradient-text {
+            background: var(--title-grad);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .tet-banner-title {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            font-weight: 900;
+            color: var(--text-heading);
+            background: var(--banner-bg);
+            border-color: var(--banner-border);
+            line-height: 1.45;
+            letter-spacing: 0.015em;
+            text-shadow: var(--banner-shadow);
+        }
+
+        .spring-calligraphy {
+            font-family: 'Dancing Script', cursive;
+            color: var(--text-script);
+            line-height: 1.4;
+        }
+
+        .li-xi-card {
+            position: relative;
+            background: var(--lixi-bg);
+            border: 1.5px solid var(--lixi-border);
+            box-shadow: var(--card-shadow);
+            transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform-style: preserve-3d;
+        }
+        .li-xi-card::before {
+            content: "";
+            position: absolute;
+            inset: 6px;
+            border: 1px dashed var(--lixi-dash);
+            border-radius: 12px;
+            pointer-events: none;
+        }
+        .li-xi-card:not(.lixi-locked):hover {
+            transform: translateY(-8px) scale(1.02);
+            border-color: var(--accent-primary);
+            box-shadow: 0 16px 32px rgba(0, 0, 0, 0.22);
+        }
+
+        .theme-btn.is-active {
+            outline: 2px solid var(--accent-primary);
+            outline-offset: 2px;
+            transform: scale(1.04);
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--scrollbar-track);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--scrollbar-thumb);
+            border-radius: 4px;
+        }
+
+        #video-container {
+            transition: all 0.5s ease-in-out;
+        }
+        .theater-mode {
+            max-width: 100% !important;
+            border-radius: 0 !important;
+        }
+    </style>
+</head>
+<body data-theme="caramel" class="font-tet antialiased relative min-h-screen pb-12">
+
+    <!-- HỌA TIẾT CHỦ ĐỀ TẾT NẰM ẨN SANG TRỌNG Ở BACKGROUND -->
+<div class="tet-watermark top-12 left-6 text-8xl md:text-9xl -rotate-12 animate-pulse"><i class="fa-solid fa-star"></i></div>
+    <div class="tet-watermark top-1/4 right-8 text-7xl md:text-9xl rotate-45 animate-pulse"><i class="fa-solid fa-sack-dollar"></i></div>
+    <div class="tet-watermark bottom-1/3 left-10 text-8xl md:text-9xl rotate-12 animate-pulse"><i class="fa-solid fa-coins"></i></div>
+    <div class="tet-watermark bottom-12 right-12 text-8xl md:text-9xl -rotate-45 animate-pulse"><i class="fa-solid fa-gem"></i></div>
+
+    <!-- Canvas Pháo Hoa & Hoa Đào/Mai Rơi -->
+    <canvas id="canvas-bg" class="fixed top-0 left-0 w-full h-full pointer-events-none z-0"></canvas>
+
+    <!-- Header & Sound Control -->
+    <header class="relative z-10 w-full px-4 sm:px-6 py-4 flex flex-wrap justify-between items-center gap-3 max-w-7xl mx-auto">
+        <div class="flex items-center space-x-3">
+           <div class="w-11 h-11 rounded-full bg-gradient-to-tr from-amber-300 via-pink-200 to-rose-400 flex items-center justify-center shadow-md border border-white overflow-hidden p-1.5">
+                <img src="icon.png" alt="Icon Tết Đinh Mùi" class="w-full h-full object-contain">
+           </div>
+            <div>
+                <h1 class="text-xl md:text-2xl font-extrabold font-tet gold-gradient-text tracking-wide">TẾT ĐINH MÙI 2027</h1>
+                <p style="color: var(--text-muted);" class="text-xs font-semibold tracking-wide">Xuân Vạn Sự Như Ý</p>
+            </div>
+        </div>
+
+        <!-- Bộ nút chọn nhanh phong màu -->
+        <div id="theme-switcher" aria-label="Chọn nhanh phong màu" class="glass-card px-3 py-1.5 rounded-full flex items-center flex-wrap gap-1.5 shadow-sm">
+            <span style="color: var(--text-muted);" class="text-[11px] font-bold px-1.5 hidden md:inline">
+                <i class="fa-solid fa-palette mr-1"></i>Phong màu:
+            </span>
+            <button type="button" data-theme-choice="caramel" onclick="setTheme('caramel')" class="theme-btn is-active px-2.5 py-1 rounded-full text-[11px] font-bold flex items-center gap-1.5 bg-[#faebd2] text-[#542708] border border-[#cfa069] transition cursor-pointer" title="Kem Bơ & Nâu Caramel Ấm Áp">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#b86b28] border border-white"></span>
+                <span>Kem Bơ</span>
+            </button>
+            <button type="button" data-theme-choice="pastel-pink" onclick="setTheme('pastel-pink')" class="theme-btn px-2.5 py-1 rounded-full text-[11px] font-bold flex items-center gap-1.5 bg-[#ffe6ef] text-[#6b1432] border border-[#f0a8c2] transition cursor-pointer" title="Hồng Pastel Sáng Dịu Dàng">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#f48fb1] border border-white"></span>
+                <span>Hồng Pastel</span>
+            </button>
+            <button type="button" data-theme-choice="peach-coral" onclick="setTheme('peach-coral')" class="theme-btn px-2.5 py-1 rounded-full text-[11px] font-bold flex items-center gap-1.5 bg-[#ffe8d6] text-[#78220e] border border-[#f2a685] transition cursor-pointer" title="San Hô Đào & Vàng Nhạt">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#ff8a65] border border-white"></span>
+                <span>San Hô Đào</span>
+            </button>
+            <button type="button" data-theme-choice="obsidian-gold" onclick="setTheme('obsidian-gold')" class="theme-btn px-2.5 py-1 rounded-full text-[11px] font-bold flex items-center gap-1.5 bg-[#24201c] text-[#f9dc84] border border-[#c9962c] transition cursor-pointer" title="Đen Than & Vàng Kim">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#eab338] border border-white"></span>
+                <span>Vàng Kim</span>
+            </button>
+            <button type="button" data-theme-choice="midnight-silver-gold" onclick="setTheme('midnight-silver-gold')" class="theme-btn px-2.5 py-1 rounded-full text-[11px] font-bold flex items-center gap-1.5 bg-[#0b1b3a] text-[#dce7f7] border border-[#f7d560]/60 transition cursor-pointer" title="Xanh Đêm & Bạc/Vàng">
+                <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-tr from-[#dce7f7] to-[#f7d560] border border-white"></span>
+                <span>Xanh Đêm</span>
+            </button>
+            <button type="button" data-theme-choice="crimson-gold" onclick="setTheme('crimson-gold')" class="theme-btn px-2.5 py-1 rounded-full text-[11px] font-bold flex items-center gap-1.5 bg-[#5c0810] text-[#ffe885] border border-[#f5c442]/70 transition cursor-pointer" title="Đỏ Truyền Thống & Vàng Kim">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#e63946] border border-[#f5c442]"></span>
+                <span>Đỏ Tết Vàng Kim</span>
+            </button>
+        </div>
+
+        <!-- Music Control Switcher -->
+        <button id="music-toggle" style="color: var(--text-heading);" class="glass-card px-4 py-2 rounded-full flex items-center space-x-2 hover:opacity-90 transition shadow-sm cursor-pointer">
+            <i id="music-icon" style="color: var(--accent-primary);" class="fa-solid fa-volume-xmark text-lg"></i>
+            <span id="music-text" class="text-sm font-bold">Bật Nhạc Tết</span>
+        </button>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 py-6 space-y-12">
+
+        <!-- Countdown Banner Section -->
+        <section class="text-center space-y-6 pt-4">
+            <div style="color: var(--text-heading);" class="inline-block px-5 py-2 rounded-full glass-card text-xs sm:text-sm font-bold tracking-wider shadow-sm">
+                <i style="color: var(--accent-gold);" class="fa-solid fa-hourglass-half mr-2"></i>Cùng Chờ Đón Khoảnh Khắc Giao Thừa
+            </div>
+
+            <div class="max-w-4xl mx-auto px-2">
+                <h2 class="tet-banner-title uppercase text-2xl sm:text-4xl md:text-5xl rounded-2xl px-5 py-5 border-2 shadow-lg">
+                    ĐẾM NGƯỢC ĐẾN TẾT NGUYÊN ĐÁN 2027
+                </h2>
+            </div>
+
+            <p class="spring-calligraphy text-2xl sm:text-3xl font-bold">
+                Chúc Xuân Đinh Mùi Sum Vầy - Đong Đầy Lộc Phúc
+            </p>
+            
+            <p class="font-medium max-w-2xl mx-auto text-xs sm:text-base leading-relaxed sm:leading-loose px-4">
+                Thời gian trôi qua, kỷ niệm ở lại. Hãy cùng đếm ngược tới năm mới Đinh Mùi và nhìn lại thước phim kỷ niệm tuyệt vời nhất của gia đình chúng ta!
+            </p>
+
+            <!-- Countdown Timer Blocks -->
+            <div id="countdown" class="grid grid-cols-4 gap-3 sm:gap-6 max-w-2xl mx-auto pt-4">
+                <div style="border-top-width: 4px; border-top-color: var(--accent-primary);" class="glass-card rounded-2xl p-3 sm:p-5 text-center shadow-lg">
+                    <span id="days" style="color: var(--text-heading);" class="block text-2xl sm:text-5xl font-black font-tet leading-none">00</span>
+                    <span style="color: var(--text-muted);" class="text-[10px] sm:text-xs font-extrabold uppercase tracking-widest mt-2 block">Ngày</span>
+                </div>
+                <div style="border-top-width: 4px; border-top-color: var(--accent-primary);" class="glass-card rounded-2xl p-3 sm:p-5 text-center shadow-lg">
+                    <span id="hours" style="color: var(--text-heading);" class="block text-2xl sm:text-5xl font-black font-tet leading-none">00</span>
+                    <span style="color: var(--text-muted);" class="text-[10px] sm:text-xs font-extrabold uppercase tracking-widest mt-2 block">Giờ</span>
+                </div>
+                <div style="border-top-width: 4px; border-top-color: var(--accent-primary);" class="glass-card rounded-2xl p-3 sm:p-5 text-center shadow-lg">
+                    <span id="minutes" style="color: var(--text-heading);" class="block text-2xl sm:text-5xl font-black font-tet leading-none">00</span>
+                    <span style="color: var(--text-muted);" class="text-[10px] sm:text-xs font-extrabold uppercase tracking-widest mt-2 block">Phút</span>
+                </div>
+                <div style="border-top-width: 4px; border-top-color: var(--accent-primary);" class="glass-card rounded-2xl p-3 sm:p-5 text-center shadow-lg">
+                    <span id="seconds" style="color: var(--text-heading);" class="block text-2xl sm:text-5xl font-black font-tet leading-none">00</span>
+                    <span style="color: var(--text-muted);" class="text-[10px] sm:text-xs font-extrabold uppercase tracking-widest mt-2 block">Giây</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SINGLE MEMORY VIDEO PLAYER (CHỈ MỞ KHI ĐÚNG GIAO THỪA) -->
+        <section id="video-container" class="glass-card rounded-3xl p-5 sm:p-8 border-2 relative overflow-hidden">
+            <div class="flex flex-col sm:flex-row items-center justify-between mb-5 pb-4 border-b gap-4 relative z-10" style="border-color: var(--card-border);">
+                <div class="text-center sm:text-left">
+                    <h3 style="color: var(--text-heading);" class="text-xl sm:text-2xl font-extrabold font-tet flex items-center justify-center sm:justify-start leading-snug">
+                        <i style="color: var(--accent-gold);" class="fa-solid fa-film mr-3"></i>Thước Phim Kỷ Niệm Đón Xuân 2027
+                    </h3>
+                    <p id="video-status-desc" style="color: var(--text-muted);" class="font-medium text-xs sm:text-sm mt-1 leading-normal">Video chỉ mở khóa khi bước sang đúng khoảnh khắc Giao Thừa</p>
+                </div>
+                
+                <div class="flex items-center space-x-3 flex-shrink-0">
+                    <button id="btn-theater" onclick="toggleTheater()" style="background: var(--btn-soft-bg); color: var(--text-heading); border-color: var(--card-border);" class="px-4 py-2 rounded-xl text-xs font-bold border transition flex items-center disabled:opacity-45 disabled:pointer-events-none cursor-pointer">
+                        <i class="fa-solid fa-expand mr-2"></i>Chế Độ Rạp Phim
+                    </button>
+                    <button onclick="shareMemory()" style="background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary)); color: var(--btn-primary-text);" class="px-4 py-2 rounded-xl text-xs font-bold transition flex items-center shadow-sm hover:brightness-105 cursor-pointer">
+                        <i class="fa-solid fa-share-nodes mr-2"></i>Chia Sẻ
+                    </button>
+                </div>
+            </div>
+
+            <!-- Single Main Video Screen + Lớp Khóa Giao Thừa -->
+            <div style="border-color: var(--card-border);" class="relative w-full aspect-video rounded-2xl overflow-hidden bg-black/80 border-2 shadow-md group">
+                <video id="main-video" class="w-full h-full object-cover" poster="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=1200&q=80">
+                    <source id="video-source" src="test.mp4" type="video/mp4">
+                    Trình duyệt của bạn không hỗ trợ phát video HTML5.
+                </video>
+
+                <!-- Lớp phủ khóa trước Giao Thừa -->
+                <div id="video-lock-overlay" style="background: var(--overlay-bg);" class="absolute inset-0 z-20 backdrop-blur-md flex flex-col items-center justify-center p-6 text-center space-y-4">
+                    <div style="border-color: var(--accent-primary); color: var(--accent-primary); background: var(--subbox-bg);" class="w-16 h-16 rounded-full border-2 flex items-center justify-center text-2xl shadow-md">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <div class="space-y-1.5 max-w-md">
+                        <h4 style="color: var(--text-heading);" class="text-lg sm:text-2xl font-extrabold font-tet leading-snug">
+                            Chưa Tới Giờ Giao Thừa
+                        </h4>
+                        <p class="text-xs sm:text-sm font-medium leading-relaxed">
+                            Thước phim kỷ niệm này được niêm phong và chỉ mở xem khi đồng hồ điểm Giao Thừa Tết Đinh Mùi 2027.
+                        </p>
+                    </div>
+                    <div style="background: var(--card-bg); border-color: var(--card-border); color: var(--text-heading);" class="lock-countdown-label px-4 py-2 rounded-full border font-extrabold text-xs sm:text-sm tracking-wide shadow-sm">
+                        Đang chờ Giao Thừa...
+                    </div>
+                    <!-- Nút dùng riêng khi bạn muốn kiểm tra thử lúc đang thiết kế web -->
+                    <button type="button" onclick="previewUnlockForTest()" style="color: var(--text-muted);" class="text-[11px] font-semibold hover:opacity-80 underline underline-offset-4 pt-1 transition cursor-pointer">
+                        Mở khóa xem thử ngay (chế độ test)
+                    </button>
+                </div>
+            </div>
+
+            <div style="background: var(--subbox-bg); border-color: var(--card-border);" class="mt-5 p-4 sm:p-5 rounded-2xl border text-center sm:text-left flex flex-col sm:flex-row items-center justify-between gap-4 relative z-10">
+                <div>
+                    <h4 style="color: var(--text-heading);" class="font-extrabold text-base sm:text-lg leading-snug">Khoảnh Khắc Sum Vầy Tết Đinh Mùi</h4>
+                    <p id="video-subnote" style="color: var(--text-muted);" class="text-xs sm:text-sm font-medium mt-1 leading-normal">Sẽ tự động mở khóa đúng 00:00:00 Giao Thừa 06/02/2027.</p>
+                </div>
+                <button id="btn-play-video" onclick="playVideo()" disabled style="background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary)); color: var(--btn-primary-text);" class="px-6 py-3 font-bold rounded-xl text-xs sm:text-sm shadow-md transition flex-shrink-0 disabled:opacity-45 disabled:cursor-not-allowed hover:brightness-105">
+                    <i class="fa-solid fa-lock mr-2"></i> Chờ Giao Thừa Để Xem
+                </button>
+            </div>
+        </section>
+
+        <!-- RÚT LÌ XÌ TƯƠNG TÁC (KHÓA ĐẾN GIAO THỪA) -->
+        <section id="lixi-section" class="space-y-6 pt-2">
+            <div class="text-center space-y-2">
+                <h3 class="text-2xl sm:text-3xl font-black font-tet gold-gradient-text leading-snug">RÚT LÌ XÌ MAY MẮN</h3>
+                <p id="lixi-status-desc" style="color: var(--text-muted);" class="font-medium text-xs sm:text-sm leading-normal">Bao lì xì đang được niêm phong, sẽ mở khi sang Giao Thừa Đinh Mùi 2027</p>
+            </div>
+
+            <div class="relative max-w-4xl mx-auto rounded-3xl overflow-hidden">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <div data-lixi-id="1" onclick="openLiXi(1)" class="li-xi-card lixi-locked cursor-not-allowed rounded-2xl p-6 text-center relative overflow-hidden group space-y-3">
+                        <div style="border-color: var(--accent-primary); color: var(--accent-primary); background: var(--subbox-bg);" class="w-14 h-14 mx-auto rounded-full border-2 flex items-center justify-center text-xl shadow-sm group-hover:rotate-12 transition">
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                        </div>
+                        <div>
+                            <h4 class="spring-calligraphy font-bold text-2xl">Lì Xì Phú Quý</h4>
+                            <p class="text-xs font-medium mt-1.5 leading-normal">Lộc tài dồi dào, kinh doanh phát đạt</p>
+                        </div>
+                        <button type="button" style="background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary)); color: var(--btn-primary-text);" class="lixi-action-btn px-5 py-2 text-xs font-bold rounded-full shadow-sm opacity-50 cursor-not-allowed">
+                            <i class="fa-solid fa-lock mr-1.5"></i>Chờ Giao Thừa
+                        </button>
+                    </div>
+
+                    <div data-lixi-id="2" onclick="openLiXi(2)" class="li-xi-card lixi-locked cursor-not-allowed rounded-2xl p-6 text-center relative overflow-hidden group space-y-3">
+                        <div style="border-color: var(--accent-primary); color: var(--accent-primary); background: var(--subbox-bg);" class="w-14 h-14 mx-auto rounded-full border-2 flex items-center justify-center text-xl shadow-sm group-hover:rotate-12 transition">
+                            <i class="fa-solid fa-gem"></i>
+                        </div>
+                        <div>
+                            <h4 class="spring-calligraphy font-bold text-2xl">Lì Xì Bình An</h4>
+                            <p class="text-xs font-medium mt-1.5 leading-normal">Sức khỏe dồi dào, vạn sự như ý</p>
+                        </div>
+                        <button type="button" style="background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary)); color: var(--btn-primary-text);" class="lixi-action-btn px-5 py-2 text-xs font-bold rounded-full shadow-sm opacity-50 cursor-not-allowed">
+                            <i class="fa-solid fa-lock mr-1.5"></i>Chờ Giao Thừa
+                        </button>
+                    </div>
+
+                    <div data-lixi-id="3" onclick="openLiXi(3)" class="li-xi-card lixi-locked cursor-not-allowed rounded-2xl p-6 text-center relative overflow-hidden group space-y-3">
+                        <div style="border-color: var(--accent-primary); color: var(--accent-primary); background: var(--subbox-bg);" class="w-14 h-14 mx-auto rounded-full border-2 flex items-center justify-center text-xl shadow-sm group-hover:rotate-12 transition">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <div>
+                            <h4 class="spring-calligraphy font-bold text-2xl">Lì Xì Hạnh Phúc</h4>
+                            <p class="text-xs font-medium mt-1.5 leading-normal">Gia đạo êm ấm, ngập tràn tình yêu</p>
+                        </div>
+                        <button type="button" style="background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary)); color: var(--btn-primary-text);" class="lixi-action-btn px-5 py-2 text-xs font-bold rounded-full shadow-sm opacity-50 cursor-not-allowed">
+                            <i class="fa-solid fa-lock mr-1.5"></i>Chờ Giao Thừa
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Lớp phủ khóa bao lì xì trước Giao Thừa -->
+                <div id="lixi-lock-overlay" style="background: var(--overlay-bg); border-color: var(--card-border);" class="absolute inset-0 z-20 rounded-2xl backdrop-blur-md border flex flex-col items-center justify-center p-6 text-center space-y-3">
+                    <div style="border-color: var(--accent-primary); color: var(--accent-primary); background: var(--subbox-bg);" class="w-14 h-14 rounded-full border-2 flex items-center justify-center text-xl shadow-sm">
+                        <i class="fa-solid fa-lock"></i>
+                    </div>
+                    <h4 style="color: var(--text-heading);" class="text-base sm:text-xl font-extrabold font-tet leading-snug">
+                        Lì Xì Đón Giao Thừa Chưa Mở
+                    </h4>
+                    <p class="text-xs sm:text-sm font-medium max-w-md leading-relaxed">
+                        Các bao lì xì may mắn sẽ tự động mở khóa đúng khoảnh khắc Giao Thừa Tết Đinh Mùi 2027.
+                    </p>
+                    <div style="background: var(--card-bg); border-color: var(--card-border); color: var(--text-heading);" class="lock-countdown-label px-4 py-1.5 rounded-full border font-extrabold text-xs tracking-wide shadow-sm">
+                        Đang chờ Giao Thừa...
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- THÔNG ĐIỆP TẾT (KHÓA ĐẾN GIAO THỪA) -->
+        <section id="wish-section" class="glass-card rounded-3xl p-6 sm:p-10 relative overflow-hidden">
+            <div class="max-w-2xl mx-auto text-center space-y-4">
+                <i style="color: var(--accent-primary);" class="fa-solid fa-quote-left text-3xl opacity-75"></i>
+                <h3 class="spring-calligraphy text-3xl sm:text-4xl font-bold">Lời Chúc Đầu Xuân 2027</h3>
+                <p id="wish-content-text" class="font-semibold font-tetSerif italic text-sm sm:text-lg leading-relaxed sm:leading-loose blur-md select-none transition duration-500 whitespace-pre-line text-left">
+                    " Chúc mừng Xuân Đinh Mùi 2027 chị iu!
+Năm mới đến mang theo những cơ hội mới, hy vọng mới và những hành trình mới. Em chúc chị năm 2027 sẽ bứt phá thật rực rỡ trong công việc, mọi kế hoạch lớn nhỏ đề ra đều gặt hái thành công vượt kỳ vọng. Chúc chị luôn có đủ nhiệt huyết để đuổi theo đam mê, đủ bản lĩnh để vượt qua thử thách và đủ bình an để tận hưởng từng khoảnh khắc ngọt ngào của cuộc sống. Dù thế giới ngoài kia có xoay chuyển thế nào, mong chị luôn nhớ rằng chị luôn là người tuyệt vời nhất trong mắt em. Chúc chị năm mới lộc tài dư dả, nhan sắc rạng ngời và luôn được yêu thương trọn vẹn!"
+                </p>
+                <div class="pt-3 flex justify-center items-center space-x-3">
+                    <span style="background: linear-gradient(90deg, transparent, var(--accent-primary));" class="h-0.5 w-12"></span>
+                    <i style="color: var(--accent-gold);" class="fa-solid fa-fan text-xs"></i>
+                    <span style="background: linear-gradient(90deg, var(--accent-primary), transparent);" class="h-0.5 w-12"></span>
+                </div>
+            </div>
+
+            <!-- Lớp phủ khóa câu chúc trước Giao Thừa -->
+            <div id="wish-lock-overlay" style="background: var(--overlay-bg);" class="absolute inset-0 z-20 backdrop-blur-md flex flex-col items-center justify-center p-6 text-center space-y-3">
+                <div style="border-color: var(--accent-primary); color: var(--accent-primary); background: var(--subbox-bg);" class="w-14 h-14 rounded-full border-2 flex items-center justify-center text-xl shadow-sm">
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <h4 style="color: var(--text-heading);" class="text-base sm:text-xl font-extrabold font-tet leading-snug">
+                    Lời Chúc Đầu Xuân Chưa Mở Khóa
+                </h4>
+                <p class="text-xs sm:text-sm font-medium max-w-md leading-relaxed">
+                    Thông điệp chúc Tết năm Đinh Mùi 2027 sẽ hiện ra khi đồng hồ điểm Giao Thừa.
+                </p>
+                <div style="background: var(--card-bg); border-color: var(--card-border); color: var(--text-heading);" class="lock-countdown-label px-4 py-1.5 rounded-full border font-extrabold text-xs tracking-wide shadow-sm">
+                    Đang chờ Giao Thừa...
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer style="border-color: var(--card-border); color: var(--text-muted);" class="relative z-10 text-center py-6 border-t text-xs font-semibold mt-8">
+        <p>© 2027 Tết Đinh Mùi - Video Kỷ Niệm Sum Vầy</p>
+        <p class="mt-1 opacity-85">Kính Chúc An Khang Thịnh Vượng - Vạn Sự Như Ý</p>
+    </footer>
+
+    <!-- LÌ XÌ MODAL POPUP -->
+    <div id="lixi-modal" style="background: var(--backdrop-dim);" class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden opacity-0 transition-opacity duration-300">
+        <div style="background: var(--modal-bg); border-color: var(--accent-primary);" class="glass-card rounded-3xl p-6 max-w-md w-full border-2 text-center relative transform scale-95 transition-transform duration-300" id="modal-content">
+            <button onclick="closeModal()" style="color: var(--text-heading);" class="absolute top-4 right-4 hover:opacity-75 text-xl cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div style="background: linear-gradient(135deg, var(--accent-primary), var(--accent-gold)); color: var(--btn-primary-text);" class="w-16 h-16 mx-auto mb-3 rounded-full flex items-center justify-center text-2xl shadow-md border-2 border-white">
+                <i class="fa-solid fa-gift"></i>
+            </div>
+            <h3 id="modal-title" class="spring-calligraphy text-3xl font-bold mb-2">Lộc Xuân Đinh Mùi 2027</h3>
+            <div style="background: var(--accent-primary);" class="w-12 h-0.5 mx-auto mb-3"></div>
+            <p id="modal-wish" class="font-medium font-tetSerif text-sm leading-relaxed mb-5 whitespace-pre-line">
+                Chúc bạn năm mới tiền tài như nước, sức khỏe dồi dào, luôn ngập tràn tiếng cười và niềm vui!
+            </p>
+            <button onclick="closeModal()" style="background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary)); color: var(--btn-primary-text);" class="w-full py-2.5 font-bold rounded-xl shadow-md hover:brightness-105 transition text-xs cursor-pointer">
+                Cảm Ơn & Nhận Lộc
+            </button>
+        </div>
+    </div>
+
+    <!-- Background Audio Component -->
+    <audio id="bg-music" loop>
+        <source src="newyear.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        /* --- 0. BỘ CHỌN NHANH PHONG MÀU --- */
+        const themeVisuals = {
+            'caramel': {
+                petals: ['#e39e54', '#f2c95c'],
+                fireworks: ['#c86d25', '#e69500', '#a84b14', '#d9822b', '#f59f00']
+            },
+            'pastel-pink': {
+                petals: ['#f598b5', '#f2c95c'],
+                fireworks: ['#d6336c', '#e69500', '#ff6b9d', '#b8325d', '#f59f00']
+            },
+            'peach-coral': {
+                petals: ['#ff9e7d', '#f2c95c'],
+                fireworks: ['#e8593c', '#e69500', '#ff7b54', '#c93b1b', '#f59f00']
+            },
+            'obsidian-gold': {
+                petals: ['#f9dc84', '#e2a93b'],
+                fireworks: ['#fff4d2', '#f9dc84', '#eab338', '#ffffff', '#ffd166']
+            },
+            'midnight-silver-gold': {
+                petals: ['#ffe38a', '#dce7f7'],
+                fireworks: ['#fff9cc', '#f7d560', '#dce7f7', '#ffbe3b', '#ffffff', '#9ec5ff']
+            },
+            'crimson-gold': {
+                petals: ['#ff6b7a', '#f5c442'],
+                fireworks: ['#fff4b8', '#f5c442', '#ff4d5a', '#e2a93b', '#ff8590']
+            }
+        };
+
+        let activePalette = themeVisuals['caramel'];
+
+        function setTheme(themeName) {
+            if (!themeVisuals[themeName]) return;
+            document.body.setAttribute('data-theme', themeName);
+            activePalette = themeVisuals[themeName];
+
+            document.querySelectorAll('.theme-btn').forEach(btn => {
+                btn.classList.toggle('is-active', btn.getAttribute('data-theme-choice') === themeName);
+            });
+
+            if (typeof petals !== 'undefined') {
+                petals.forEach(p => {
+                    p.color = activePalette.petals[Math.floor(Math.random() * activePalette.petals.length)];
+                });
+            }
+
+            try {
+                localStorage.setItem('tet2027_theme', themeName);
+            } catch (_) {}
+        }
+
+        /* --- 1. ĐẾM NGƯỢC & KHÓA VIDEO, LÌ XÌ, CÂU CHÚC ĐẾN ĐÚNG GIAO THỪA --- */
+        const tetDate = new Date('2027-02-06T00:00:00+07:00').getTime();
+        let testUnlocked = false;
+        let isUnlocked = false;
+        let celebrationTriggered = false;
+
+        const videoEl = document.getElementById('main-video');
+        const lockOverlay = document.getElementById('video-lock-overlay');
+        const lockCountdownLabels = document.querySelectorAll('.lock-countdown-label');
+        const btnPlayVideo = document.getElementById('btn-play-video');
+        const btnTheater = document.getElementById('btn-theater');
+        const videoStatusDesc = document.getElementById('video-status-desc');
+        const videoSubnote = document.getElementById('video-subnote');
+
+        const lixiLockOverlay = document.getElementById('lixi-lock-overlay');
+        const lixiStatusDesc = document.getElementById('lixi-status-desc');
+        const lixiCards = document.querySelectorAll('.li-xi-card');
+        const lixiActionBtns = document.querySelectorAll('.lixi-action-btn');
+
+        const wishLockOverlay = document.getElementById('wish-lock-overlay');
+        const wishContentText = document.getElementById('wish-content-text');
+
+        const musicBtn = document.getElementById('music-toggle');
+        const bgMusic = document.getElementById('bg-music');
+        const musicIcon = document.getElementById('music-icon');
+        const musicText = document.getElementById('music-text');
+        let isPlaying = false;
+
+        function muteBackgroundMusic() {
+            bgMusic.pause();
+            isPlaying = false;
+            musicIcon.className = "fa-solid fa-volume-xmark text-lg";
+            musicText.innerText = "Bật Nhạc Tết";
+        }
+
+        videoEl.addEventListener('play', function () {
+            if (!isUnlocked) {
+                videoEl.pause();
+                videoEl.currentTime = 0;
+                return;
+            }
+            muteBackgroundMusic();
+        });
+
+        function applyGiaoThuaLockState(unlocked, distance) {
+            isUnlocked = unlocked;
+
+            if (unlocked) {
+                if (!celebrationTriggered) {
+                    celebrationTriggered = true;
+                    triggerGrandFireworksSalvo();
+                }
+
+                lockOverlay.classList.add('hidden');
+                videoEl.setAttribute('controls', 'controls');
+                btnPlayVideo.disabled = false;
+                btnTheater.disabled = false;
+                btnPlayVideo.innerHTML = '<i class="fa-solid fa-play mr-2"></i> Phát Video Kỷ Niệm';
+                videoStatusDesc.innerText = 'Đã sang Giao Thừa! Thước phim kỷ niệm đã mở khóa.';
+                videoSubnote.innerText = 'Chúc mừng năm mới Đinh Mùi — hãy thưởng thức khoảnh khắc này!';
+
+                lixiLockOverlay.classList.add('hidden');
+                lixiStatusDesc.innerText = 'Nhấp vào một bao lì xì để mở ra may mắn & lộc xuân Đinh Mùi 2027';
+                lixiCards.forEach(card => {
+                    card.classList.remove('lixi-locked', 'cursor-not-allowed');
+                    card.classList.add('cursor-pointer');
+                });
+                lixiActionBtns.forEach(btn => {
+                    btn.classList.remove('opacity-50', 'cursor-not-allowed');
+                    btn.classList.add('hover:brightness-105', 'cursor-pointer');
+                    btn.innerHTML = 'Mở Lì Xì';
+                });
+
+                wishLockOverlay.classList.add('hidden');
+                wishContentText.classList.remove('blur-md', 'select-none');
+            } else {
+                videoEl.pause();
+                videoEl.currentTime = 0;
+                videoEl.removeAttribute('controls');
+                lockOverlay.classList.remove('hidden');
+                btnPlayVideo.disabled = true;
+                btnTheater.disabled = true;
+                btnPlayVideo.innerHTML = '<i class="fa-solid fa-lock mr-2"></i> Chờ Giao Thừa Để Xem';
+                videoStatusDesc.innerText = 'Video chỉ mở khóa khi bước sang đúng khoảnh khắc Giao Thừa';
+                videoSubnote.innerText = 'Sẽ tự động mở khóa đúng 00:00:00 Giao Thừa 06/02/2027.';
+
+                lixiLockOverlay.classList.remove('hidden');
+                lixiStatusDesc.innerText = 'Bao lì xì đang được niêm phong, sẽ mở khi sang Giao Thừa Đinh Mùi 2027';
+                lixiCards.forEach(card => {
+                    card.classList.add('lixi-locked', 'cursor-not-allowed');
+                    card.classList.remove('cursor-pointer');
+                });
+                lixiActionBtns.forEach(btn => {
+                    btn.classList.add('opacity-50', 'cursor-not-allowed');
+                    btn.classList.remove('hover:brightness-105', 'cursor-pointer');
+                    btn.innerHTML = '<i class="fa-solid fa-lock mr-1.5"></i>Chờ Giao Thừa';
+                });
+
+                wishLockOverlay.classList.remove('hidden');
+                wishContentText.classList.add('blur-md', 'select-none');
+
+                if (typeof distance === 'number' && distance > 0) {
+                    const d = Math.floor(distance / (1000 * 60 * 60 * 24));
+                    const h = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                    const m = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                    const s = Math.floor((distance % (1000 * 60)) / 1000);
+                    const text = `Còn ${d} ngày ${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')} nữa mới mở`;
+                    lockCountdownLabels.forEach(el => {
+                        el.innerText = text;
+                    });
+                }
+            }
+        }
+
+        function previewUnlockForTest() {
+            testUnlocked = true;
+            applyGiaoThuaLockState(true, 0);
+        }
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = tetDate - now;
+            const reachedGiaoThua = distance <= 0 || testUnlocked;
+
+            if (distance <= 0) {
+                document.getElementById('days').innerText = '00';
+                document.getElementById('hours').innerText = '00';
+                document.getElementById('minutes').innerText = '00';
+                document.getElementById('seconds').innerText = '00';
+            } else {
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                document.getElementById('days').innerText = String(days).padStart(2, '0');
+                document.getElementById('hours').innerText = String(hours).padStart(2, '0');
+                document.getElementById('minutes').innerText = String(minutes).padStart(2, '0');
+                document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
+            }
+
+            applyGiaoThuaLockState(reachedGiaoThua, distance);
+        }
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        /* --- 2. VIDEO HELPER FUNCTIONS --- */
+        function playVideo() {
+            if (!isUnlocked) return;
+            muteBackgroundMusic();
+            videoEl.play();
+            videoEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function toggleTheater() {
+            if (!isUnlocked) return;
+            const videoCard = document.getElementById('video-container');
+            videoCard.classList.toggle('theater-mode');
+            videoCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        function shareMemory() {
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Đếm Ngược Giao Thừa & Video Kỷ Niệm Tết 2027',
+                    text: 'Cùng chờ Giao Thừa Tết Đinh Mùi 2027 để mở xem video kỷ niệm nhé!',
+                    url: window.location.href,
+                }).catch(() => {});
+            } else {
+                alert('Đã sao chép liên kết!');
+            }
+        }
+
+        /* --- 3. LÌ XÌ INTERACTIVE MODAL --- */
+        const wishes = [
+            "Đinh Mùi gõ cửa đón xuân sang,\nPhú quý theo chân vào tận phòng.\nTiền tài rủng rỉnh, két mau đầy,\nDanh toại công thành, thỏa ước mong.\n\nChúc cho năm mới lộc muôn nhà,\nMua bán hanh thông, đón gấm hoa.\nSự nghiệp vinh hoa thêm vững bước,\nKế hoạch làm đâu cũng phát tài.",
+            "Đinh Mùi gõ cửa xuân sang\n Chúc chị nhan sắc rộn ràng niềm vui\nTiền tài rủng rỉnh túi vui\nBình an, hạnh phúc trọn đời thong dong.\nChúc chị năm mới thắm tươi\nLúc nào cũng sẵn nụ cười trên môi\nCông danh sự nghiệp thăng rồi\nTình duyên thắm thiết, trọn đời an yên.",
+            "Nụ cười luôn nở ở trên môi,\nHạnh phúc tràn đong khắp lối rồi.\nTình nghĩa đong đầy, thêm ấm áp,\nĐón mùa xuân mới rạng ngời thôi!\n\nĐinh Mùi mang đến muôn điều hay,\nHạnh phúc ngập tràn trong mỗi ngày.\nGia đình êm ấm, ngàn thương mến,\nNiềm vui vẹn tròn nâng chén bay."
+        ];
+
+        function openLiXi(id) {
+            if (!isUnlocked) return;
+            const modal = document.getElementById('lixi-modal');
+            const modalContent = document.getElementById('modal-content');
+            const wishText = document.getElementById('modal-wish');
+
+            wishText.innerText = wishes[id - 1] || wishes[0];
+
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modalContent.classList.remove('scale-95');
+                modalContent.classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('lixi-modal');
+            const modalContent = document.getElementById('modal-content');
+
+            modal.classList.add('opacity-0');
+            modalContent.classList.remove('scale-100');
+            modalContent.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        /* --- 4. MUSIC CONTROLLER --- */
+        musicBtn.addEventListener('click', () => {
+            if (isPlaying) {
+                bgMusic.pause();
+                musicIcon.className = "fa-solid fa-volume-xmark text-lg";
+                musicText.innerText = "Bật Nhạc Tết";
+            } else {
+                bgMusic.play().then(() => {
+                    musicIcon.className = "fa-solid fa-volume-high text-lg animate-pulse";
+                    musicText.innerText = "Tắt Nhạc";
+                }).catch(() => {});
+            }
+            isPlaying = !isPlaying;
+        });
+
+       /* --- 5. CANVAS BACKGROUND (FIREWORKS + PETALS + LÌ XÌ RƠI) --- */
+        const canvas = document.getElementById('canvas-bg');
+        const ctx = canvas.getContext('2d');
+
+        let width = canvas.width = window.innerWidth;
+        let height = canvas.height = window.innerHeight;
+
+        window.addEventListener('resize', () => {
+            width = canvas.width = window.innerWidth;
+            height = canvas.height = window.innerHeight;
+        });
+
+        class Petal {
+            constructor() {
+                this.x = Math.random() * width;
+                this.y = Math.random() * height - height;
+                this.size = Math.random() * 8 + 4;
+                this.speedY = Math.random() * 1.5 + 0.8;
+                this.speedX = Math.random() * 1 - 0.5;
+                this.color = activePalette.petals[Math.floor(Math.random() * activePalette.petals.length)];
+                this.angle = Math.random() * 360;
+            }
+            update() {
+                this.y += this.speedY;
+                this.x += this.speedX;
+                this.angle += 1;
+                if (this.y > height) {
+                    this.y = -10;
+                    this.x = Math.random() * width;
+                }
+            }
+            draw() {
+                ctx.save();
+                ctx.translate(this.x, this.y);
+                ctx.rotate((this.angle * Math.PI) / 180);
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.ellipse(0, 0, this.size, this.size / 2, 0, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            }
+        }
+
+        class FallingLiXi {
+            constructor() {
+                this.reset(true);
+            }
+            reset(initial = false) {
+                this.x = Math.random() * width;
+                this.y = initial ? (Math.random() * height - height) : -36;
+                this.w = Math.random() * 7 + 16;   // Chiều rộng bao lì xì: 16 - 23px
+                this.h = this.w * 1.38;            // Tỷ lệ cao bao lì xì
+                this.speedY = Math.random() * 0.9 + 0.65;
+                this.swingAmp = Math.random() * 0.8 + 0.4;
+                this.swingPhase = Math.random() * Math.PI * 2;
+                this.angle = (Math.random() - 0.5) * 28;
+                this.rotSpeed = (Math.random() - 0.5) * 1.1;
+                this.alpha = Math.random() * 0.25 + 0.72;
+            }
+            update() {
+                this.y += this.speedY;
+                this.swingPhase += 0.025;
+                this.x += Math.cos(this.swingPhase) * this.swingAmp;
+                this.angle += this.rotSpeed;
+                if (this.y > height + 40) {
+                    this.reset(false);
+                }
+            }
+            draw() {
+                const bodyColor = activePalette.fireworks[0] || '#e63946';
+                const trimColor = activePalette.petals[1] || '#f5c442';
+
+                ctx.save();
+                ctx.globalAlpha = this.alpha;
+                ctx.translate(this.x, this.y);
+                ctx.rotate((this.angle * Math.PI) / 180);
+
+                // Thân bao lì xì
+                ctx.fillStyle = '#c81e2b';
+                ctx.strokeStyle = trimColor;
+                ctx.lineWidth = 1.3;
+                ctx.beginPath();
+                ctx.roundRect(-this.w / 2, -this.h / 2, this.w, this.h, 3);
+                ctx.fill();
+                ctx.stroke();
+
+                // Nắp gập phía trên
+                ctx.beginPath();
+                ctx.moveTo(-this.w / 2 + 1, -this.h / 2 + this.h * 0.28);
+                ctx.quadraticCurveTo(0, -this.h / 2 + this.h * 0.42, this.w / 2 - 1, -this.h / 2 + this.h * 0.28);
+                ctx.stroke();
+
+                // Đồng tiền / chữ lộc nhỏ ở giữa
+                ctx.fillStyle = trimColor;
+                ctx.beginPath();
+                ctx.arc(0, this.h * 0.08, Math.min(this.w, this.h) * 0.16, 0, Math.PI * 2);
+                ctx.fill();
+
+                ctx.restore();
+            }
+        }
+
+        class Particle {
+            constructor(x, y, color, isCelebration = false) {
+                this.x = x;
+                this.y = y;
+                this.prevX = x;
+                this.prevY = y;
+                this.color = color;
+                const speedFactor = isCelebration ? 1.45 : 1;
+                this.radius = isCelebration ? (Math.random() * 3.2 + 1.4) : (Math.random() * 2.5 + 1);
+                const angle = Math.random() * Math.PI * 2;
+                const speed = (Math.random() * 5.5 + 1.5) * speedFactor;
+                this.velocity = {
+                    x: Math.cos(angle) * speed,
+                    y: Math.sin(angle) * speed
+                };
+                this.gravity = isCelebration ? 0.055 : 0.035;
+                this.friction = 0.985;
+                this.alpha = 1;
+                this.decay = isCelebration ? (Math.random() * 0.015 + 0.01) : (Math.random() * 0.02 + 0.015);
+                this.isCelebration = isCelebration;
+            }
+            draw() {
+                ctx.save();
+                ctx.globalAlpha = Math.max(0, this.alpha);
+                if (this.isCelebration) {
+                    ctx.beginPath();
+                    ctx.moveTo(this.prevX, this.prevY);
+                    ctx.lineTo(this.x, this.y);
+                    ctx.strokeStyle = this.color;
+                    ctx.lineWidth = this.radius * 0.9;
+                    ctx.lineCap = 'round';
+                    ctx.stroke();
+                }
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.fillStyle = this.color;
+                ctx.shadowBlur = this.isCelebration ? 12 : 5;
+                ctx.shadowColor = this.color;
+                ctx.fill();
+                ctx.restore();
+            }
+            update() {
+                this.prevX = this.x;
+                this.prevY = this.y;
+                this.velocity.x *= this.friction;
+                this.velocity.y = this.velocity.y * this.friction + this.gravity;
+                this.x += this.velocity.x;
+                this.y += this.velocity.y;
+                this.alpha -= this.decay;
+            }
+        }
+
+        const petals = Array.from({ length: 45 }, () => new Petal());
+        const fallingLixi = Array.from({ length: 14 }, () => new FallingLiXi());
+        let particles = [];
+
+        function createFirework(customX, customY, isCelebration = false) {
+            const x = typeof customX === 'number' ? customX : Math.random() * width;
+            const y = typeof customY === 'number' ? customY : Math.random() * (height * 0.52);
+            const colors = activePalette.fireworks;
+            const color = colors[Math.floor(Math.random() * colors.length)];
+            const count = isCelebration ? 68 : 34;
+
+            for (let i = 0; i < count; i++) {
+                particles.push(new Particle(x, y, color, isCelebration));
+            }
+        }
+
+        function triggerGrandFireworksSalvo() {
+            for (let i = 0; i < 7; i++) {
+                setTimeout(() => {
+                    const rx = width * (0.18 + Math.random() * 0.64);
+                    const ry = height * (0.14 + Math.random() * 0.34);
+                    createFirework(rx, ry, true);
+                }, i * 240);
+            }
+        }
+
+        setInterval(() => {
+            if (isUnlocked) {
+                createFirework(undefined, undefined, true);
+                if (Math.random() > 0.35) {
+                    setTimeout(() => createFirework(undefined, undefined, true), 450);
+                }
+            } else {
+                createFirework(undefined, undefined, false);
+            }
+        }, isUnlocked ? 950 : 1800);
+
+        function animate() {
+            ctx.clearRect(0, 0, width, height);
+            petals.forEach(petal => {
+                petal.update();
+                petal.draw();
+            });
+            fallingLixi.forEach(lixi => {
+                lixi.update();
+                lixi.draw();
+            });
+            particles.forEach((particle, index) => {
+                if (particle.alpha <= 0) {
+                    particles.splice(index, 1);
+                } else {
+                    particle.update();
+                    particle.draw();
+                }
+            });
+            requestAnimationFrame(animate);
+        }
+
+        window.onload = function() {
+            try {
+                const saved = localStorage.getItem('tet2027_theme');
+                if (saved && themeVisuals[saved]) {
+                    setTheme(saved);
+                }
+            } catch (_) {}
+            animate();
+        };
+    </script>
+</body>
+</html>
