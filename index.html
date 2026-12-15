@@ -369,7 +369,7 @@
 <body data-theme="caramel" class="font-tet antialiased relative min-h-screen pb-12">
 
     <!-- HỌA TIẾT CHỦ ĐỀ TẾT NẰM ẨN SANG TRỌNG Ở BACKGROUND -->
-<div class="tet-watermark top-12 left-6 text-8xl md:text-9xl -rotate-12 animate-pulse"><i class="fa-solid fa-star"></i></div>
+    <div class="tet-watermark top-12 left-6 text-8xl md:text-9xl -rotate-12 animate-pulse"><i class="fa-solid fa-star"></i></div>
     <div class="tet-watermark top-1/4 right-8 text-7xl md:text-9xl rotate-45 animate-pulse"><i class="fa-solid fa-sack-dollar"></i></div>
     <div class="tet-watermark bottom-1/3 left-10 text-8xl md:text-9xl rotate-12 animate-pulse"><i class="fa-solid fa-coins"></i></div>
     <div class="tet-watermark bottom-12 right-12 text-8xl md:text-9xl -rotate-45 animate-pulse"><i class="fa-solid fa-gem"></i></div>
@@ -605,7 +605,7 @@
                 <i style="color: var(--accent-primary);" class="fa-solid fa-quote-left text-3xl opacity-75"></i>
                 <h3 class="spring-calligraphy text-3xl sm:text-4xl font-bold">Lời Chúc Đầu Xuân 2027</h3>
                 <p id="wish-content-text" class="font-semibold font-tetSerif italic text-sm sm:text-lg leading-relaxed sm:leading-loose blur-md select-none transition duration-500 whitespace-pre-line text-left">
-                    " Chúc mừng Xuân Đinh Mùi 2027 chị iu!
+                        " Chúc mừng Xuân Đinh Mùi 2027 chị iu!
 Năm mới đến mang theo những cơ hội mới, hy vọng mới và những hành trình mới. Em chúc chị năm 2027 sẽ bứt phá thật rực rỡ trong công việc, mọi kế hoạch lớn nhỏ đề ra đều gặt hái thành công vượt kỳ vọng. Chúc chị luôn có đủ nhiệt huyết để đuổi theo đam mê, đủ bản lĩnh để vượt qua thử thách và đủ bình an để tận hưởng từng khoảnh khắc ngọt ngào của cuộc sống. Dù thế giới ngoài kia có xoay chuyển thế nào, mong chị luôn nhớ rằng chị luôn là người tuyệt vời nhất trong mắt em. Chúc chị năm mới lộc tài dư dả, nhan sắc rạng ngời và luôn được yêu thương trọn vẹn!"
                 </p>
                 <div class="pt-3 flex justify-center items-center space-x-3">
@@ -660,9 +660,7 @@ Năm mới đến mang theo những cơ hội mới, hy vọng mới và những
     </div>
 
     <!-- Background Audio Component -->
-    <audio id="bg-music" loop>
-        <source src="newyear.mp3" type="audio/mpeg">
-    </audio>
+    <audio id="bg-music"></audio>
 
     <script>
         /* --- 0. BỘ CHỌN NHANH PHONG MÀU --- */
@@ -742,6 +740,46 @@ Năm mới đến mang theo những cơ hội mới, hy vọng mới và những
         const musicIcon = document.getElementById('music-icon');
         const musicText = document.getElementById('music-text');
         let isPlaying = false;
+
+        /* Danh sách nhạc Tết phát ngẫu nhiên (thêm tên các file .mp3 của bạn vào đây) */
+        const tetPlaylist = [
+            '1.mp3',
+            '2.mp3',
+            '3.mp3'
+        ];
+        let currentTrackIndex = -1;
+
+        function getRandomTrackIndex() {
+            if (tetPlaylist.length <= 1) return 0;
+            let nextIndex;
+            do {
+                nextIndex = Math.floor(Math.random() * tetPlaylist.length);
+            } while (nextIndex === currentTrackIndex);
+            return nextIndex;
+        }
+
+        function playRandomTetMusic() {
+            if (!tetPlaylist.length) return;
+            currentTrackIndex = getRandomTrackIndex();
+            bgMusic.src = tetPlaylist[currentTrackIndex];
+            bgMusic.currentTime = 0;
+
+            bgMusic.play().then(() => {
+                isPlaying = true;
+                musicIcon.className = "fa-solid fa-volume-high text-lg animate-pulse";
+                musicText.innerText = "Tắt Nhạc";
+            }).catch(() => {
+                isPlaying = false;
+                musicIcon.className = "fa-solid fa-volume-xmark text-lg";
+                musicText.innerText = "Bật Nhạc Tết";
+            });
+        }
+
+        bgMusic.addEventListener('ended', () => {
+            if (isPlaying) {
+                playRandomTetMusic();
+            }
+        });
 
         function muteBackgroundMusic() {
             bgMusic.pause();
@@ -923,19 +961,13 @@ Năm mới đến mang theo những cơ hội mới, hy vọng mới và những
             }, 300);
         }
 
-        /* --- 4. MUSIC CONTROLLER --- */
+        /* --- 4. MUSIC CONTROLLER (RANDOM KHI BẬT NHẠC) --- */
         musicBtn.addEventListener('click', () => {
             if (isPlaying) {
-                bgMusic.pause();
-                musicIcon.className = "fa-solid fa-volume-xmark text-lg";
-                musicText.innerText = "Bật Nhạc Tết";
+                muteBackgroundMusic();
             } else {
-                bgMusic.play().then(() => {
-                    musicIcon.className = "fa-solid fa-volume-high text-lg animate-pulse";
-                    musicText.innerText = "Tắt Nhạc";
-                }).catch(() => {});
+                playRandomTetMusic();
             }
-            isPlaying = !isPlaying;
         });
 
        /* --- 5. CANVAS BACKGROUND (FIREWORKS + PETALS + LÌ XÌ RƠI) --- */
